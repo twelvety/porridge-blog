@@ -5,6 +5,18 @@
   </head>
   <body>
     <outline text="November 2026" type="calendarMonth" date="2026-11">
+      <outline text="30th November" type="calendarDay" date="2026-11-30">
+        <outline text="[Organum: An org-mode outliner that lives in your browser](https://organum.puddingtime.net/). This works astonishingly well. I feel like I’m cheating on Emacs by just testing it." created="Tue, 01 Dec 2026 03:03:31 GMT"/>
+        <outline text="[Jetty Pro](https://hypercritical.co/jetty-pro/) by John Siracusa" created="Tue, 01 Dec 2026 03:05:00 GMT" isUntitled="true">
+          <outline text="&gt; Jetty Pro creates customizable Dock-like floating palettes around the edges of your Mac’s displays. These palettes can contain any combination of files, folders, volumes, apps, Shortcuts, spacers, dividers, and even the Trash. Use Jetty Pro to augment the macOS Dock with additional palettes, or use it to [replace the Dock entirely](https://hypercritical.co/jetty-pro/#template-dock-replace)." created="Tue, 01 Dec 2026 03:05:45 GMT"/>
+        </outline>
+        <outline text="I have been filling my eyes and brain with the lowest quality dreck on BlueSky, Reddit, and Instagram. It’s time to get back to reading what real humans are writing on their own spaces (called “blogs”)." created="Tue, 01 Dec 2026 03:13:06 GMT"/>
+        <outline text="Practiced keyboard for 15 minutes before dinner. Just sat down at the Nord, set it to the White Grand patch, and went through all the major triads at random. I need to get to where my hands know their shapes without me thinking about it. I should have done it without looking." created="Tue, 01 Dec 2026 03:13:15 GMT"/>
+        <outline text="[Opinion | The ‘Everywhere, All at Once’ Cybersecurity Crisis](https://www.nytimes.com/2026/11/24/opinion/ezra-klein-podcast-nicole-perlroth.html) Ezra Klein interviewed (and for once, interrupted very little) Nicole Perlroth:" created="Tue, 01 Dec 2026 03:14:19 GMT">
+          <outline text="&gt; There are people, like Jason Clinton, who’s the deputy chief information security officer at Anthropic, who say that we’re in for a roughly 18-month window of pain and that we will come out the other side much more secure, with systems much more reliable than they have been in this era of technical debt." created="Tue, 01 Dec 2026 03:14:20 GMT"/>
+          <outline text="&gt; I think that is incredibly optimistic. That would assume that we are prepared to rip out and replace every old, archaic system — that we have people who know how these systems were put together in the first place and who can rip them out in a way that these breakages won’t lead to cascading supply-chain failures. That at the same time we’re trying to undergo this transition, we’re not going to be hit constantly by these A.I.-enabled attackers — not just one group but every potential group out there in the world." created="Tue, 01 Dec 2026 03:14:22 GMT"/>
+        </outline>
+      </outline>
       <outline text="29th November" type="calendarDay" date="2026-11-29">
         <outline text="Saw [Christmas In Connecticut](https://boxd.it/1PFA) at the Byrd. Old movies always make me want to go back to pen and paper. People in 1945 didn’t need YouTube videos to teach them to play piano, or language learning apps, or digital task managers, or searchable digital journals, or AI agents to orchestrate. They just wrote things down and practiced them and got better at them. What’s my excuse? Why does everything have to be so fast?" created="Mon, 30 Nov 2026 04:34:36 GMT" isUntitled="true">
           <outline text="![Barbara Stanwyck and Dennis Morgan in &quot;Christmas In Connecticut&quot;](/images/2026/11/christmas-in-connecticut-34-30000245.webp)" created="Mon, 30 Nov 2026 04:59:29 GMT"/>
