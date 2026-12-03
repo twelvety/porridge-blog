@@ -5,6 +5,21 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="2nd December" type="calendarDay" date="2026-12-02">
+        <outline text="One of the privileges of working at Wachovia Securities was having a manager who introduced me to Warren Buffett’s [Berkshire Hathaway letters to shareholders](https://www.berkshirehathaway.com/dec0126.pdf). (Via [Jack S.](https://itadakimasu.net/2026/12/01/warren-buffett/))" created="Thu, 03 Dec 2026 03:52:10 GMT"/>
+        <outline text="[Super C80 Analog Synth for iPhone, iPad, and Mac | AudioKit Pro](https://audiokitpro.com/superc80/)" created="Thu, 03 Dec 2026 03:52:16 GMT">
+          <outline text="&gt; You’ll feel like Vangelis." created="Thu, 03 Dec 2026 03:53:36 GMT"/>
+          <outline text="Bought it instantly. AudioKit Pro only makes good stuff." created="Thu, 03 Dec 2026 03:53:37 GMT"/>
+        </outline>
+        <outline text="[FLX Film Lab](https://github.com/felixjablonka/flx-film-lab)." created="Thu, 03 Dec 2026 03:54:21 GMT">
+          <outline text="&gt; A Mac/Windows app for shooting digital as if it were film. Its film stocks are physical models, not presets. Expose RAW photos onto virtual negatives, print in a darkroom workflow, and grade log video through the same film engine, or bake your looks directly into LUTs. The film model is a native port of spektrafilm." created="Thu, 03 Dec 2026 03:54:36 GMT"/>
+          <outline text="Another one based on [agx-emulsion / spektrafilm](https://github.com/andreavolpato/spektrafilm)!"/>
+        </outline>
+        <outline text="[Attention Kmart shoppers — in-store tapes, 1973–1992](https://www.attentionshoppers.net/)" created="Thu, 03 Dec 2026 03:54:44 GMT">
+          <outline text="&gt; Tape-Athon Corporation of Hawthorne, California leased these tapes to Kmart. A new one arrived each month and played over the store PA all day. From December 1991, they came from Tower Sound &amp; Communications of Greenville, Ohio." created="Thu, 03 Dec 2026 03:54:54 GMT"/>
+          <outline text="&gt; Mark Davis, who worked at Kmart from 1989 to 1999, saved most of them from the trash and uploaded them to the Internet Archive." created="Thu, 03 Dec 2026 03:54:55 GMT"/>
+        </outline>
+      </outline>
       <outline text="1st December" type="calendarDay" date="2026-12-01">
         <outline text="[Greycard raw photo editor](https://greycard.org/)" created="Wed, 02 Dec 2026 03:54:56 GMT">
           <outline text="&gt; It can learn your camera's own rendering from the JPEG inside your raws and lay it on as a look." created="Wed, 02 Dec 2026 03:55:08 GMT"/>
