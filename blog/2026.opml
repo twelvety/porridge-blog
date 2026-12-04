@@ -29,7 +29,7 @@
           <outline text="&gt; You’ll feel like Vangelis." created="Thu, 03 Dec 2026 03:53:36 GMT"/>
           <outline text="Bought it instantly. AudioKit Pro only makes good stuff." created="Thu, 03 Dec 2026 03:53:37 GMT"/>
         </outline>
-        <outline text="[FLX Film Lab](https://github.com/felixjablonka/flx-film-lab)." created="Thu, 03 Dec 2026 03:54:21 GMT">
+        <outline text="[FLX Film Lab](https://github.com/felixjablonka/flx-film-lab)" created="Thu, 03 Dec 2026 03:54:21 GMT">
           <outline text="&gt; A Mac/Windows app for shooting digital as if it were film. Its film stocks are physical models, not presets. Expose RAW photos onto virtual negatives, print in a darkroom workflow, and grade log video through the same film engine, or bake your looks directly into LUTs. The film model is a native port of spektrafilm." created="Thu, 03 Dec 2026 03:54:36 GMT"/>
           <outline text="Another one based on [agx-emulsion / spektrafilm](https://github.com/andreavolpato/spektrafilm)!"/>
         </outline>
