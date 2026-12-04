@@ -5,6 +5,9 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="4th December" type="calendarDay" date="2026-12-04">
+        <outline text="Oops. This is supposed to be 12/3." created="Fri, 04 Dec 2026 05:11:10 GMT"/>
+      </outline>
       <outline text="2nd December" type="calendarDay" date="2026-12-02">
         <outline text="One of the privileges of working at Wachovia Securities was having a manager who introduced me to Warren Buffett’s [Berkshire Hathaway letters to shareholders](https://www.berkshirehathaway.com/dec0126.pdf). (Via [Jack S.](https://itadakimasu.net/2026/12/01/warren-buffett/))" created="Thu, 03 Dec 2026 03:52:10 GMT"/>
         <outline text="[Super C80 Analog Synth for iPhone, iPad, and Mac | AudioKit Pro](https://audiokitpro.com/superc80/)" created="Thu, 03 Dec 2026 03:52:16 GMT">
