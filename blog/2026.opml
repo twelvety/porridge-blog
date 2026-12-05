@@ -5,6 +5,14 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="4th December" type="calendarDay" date="2026-12-04">
+        <outline text="Maybe I need a cold storage folder of Markdown files for stuff in Things 3 that I’m not doing right now/soon, but don’t want cluttering up the app. There are projects and tasks that have been in there for literally years that I may not do soon or ever. Wouldn’t it be better to have them files and folders if they’re not getting done anytime in the next six months? Hasn’t this become a refrigerator full of rotten food by now? We know how this ends, though. I offload a bunch of information and then never look at it again. Which may be the point." created="Sat, 05 Dec 2026 04:07:00 GMT"/>
+        <outline text="I’m sick. I could feel it coming on since this morning. Not going to the cookie exchange or the 16mm movie this weekend. Fine." created="Sat, 05 Dec 2026 04:07:04 GMT"/>
+        <outline text="[Ian MacKaye on success | Instagram](https://www.instagram.com/reel/DghvsbxOEBT/?knvt=MTVqMW94MzhjNG5xeg==)&lt;!-- {&quot;preview&quot;:&quot;true&quot;} --&gt;" created="Sat, 05 Dec 2026 04:07:05 GMT">
+          <outline text="&gt; I've never thought, for instance, that anything I've ever done was anything but a success. Because if I actually did it — like if I actually got together with someone and played — it was an incredible success, you know? And if I wrote a song, that was an incredible success." created="Sat, 05 Dec 2026 04:07:06 GMT"/>
+          <outline text="&gt; I never thought, well, there's a line — well, if I reach this line then I would be successful. I've been successful since the beginning. I think everyone is. I think that's just been an illusion that we're not, you know." created="Sat, 05 Dec 2026 04:07:08 GMT"/>
+        </outline>
+      </outline>
       <outline text="3rd December" type="calendarDay" date="2026-12-03">
         <outline text="[Pizza &amp; Beer Of Richmond](https://pbrva.com/) pizzas are smaller than they appear here. We always get two!" created="Thu, 03 Dec 2026 05:34:05 GMT" isUntitled="true">
           <outline text="![A pepperoni and a cheese pizza from Pizza &amp; Beer of Richmond](/images/2026/12/97760642-159e-4c88-9cba-8bb73395d08d-1-1-04003626.webp)" created="Thu, 03 Dec 2026 05:34:14 GMT"/>
