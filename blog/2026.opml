@@ -5,6 +5,24 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="5th December" type="calendarDay" date="2026-12-05">
+        <outline text="Still sick. Just a bad cold. Not the flu or anything." created="Sun, 06 Dec 2026 03:10:04 GMT"/>
+        <outline text="[Bramble · A password manager that syncs between your devices](https://bramble.sh/)" created="Sun, 06 Dec 2026 03:10:41 GMT">
+          <outline text="&gt;Bramble syncs your passwords between your phone, computer and browser. Everything is end-to-end encrypted. Your passwords are saved only on your devices, not on a server. You do not need an account, and only you can open your vault." created="Sun, 06 Dec 2026 03:10:48 GMT"/>
+          <outline text="Not looking to leave 1Password anytime soon, though." created="Sun, 06 Dec 2026 03:10:49 GMT"/>
+        </outline>
+        <outline text="https://youtube.com/watch?v=CCK89V4NpJY" created="Sun, 06 Dec 2026 03:10:57 GMT"/>
+        <outline text="[minidisc.wiki](https://www.minidisc.wiki/)" created="Sun, 06 Dec 2026 03:11:10 GMT">
+          <outline text="I loved MiniDiscs. They were compressed, but they sounded pretty dang good. They were small and cute, rewritable, you could reorder the tracks in the TOC, and give them titles. And I don’t think they suffered from CD rot. I still have a couple of hundred, all dubbed from records and CDs, or bootlegged at shows. My portable Sony recorder and Sony home deck still work fine." created="Sun, 06 Dec 2026 03:14:21 GMT"/>
+        </outline>
+        <outline text="[He Was With the Beatles Through It All. His Keepsakes Were Almost Lost. | NYT](https://www.nytimes.com/2026/12/05/books/mal-evans-beatles-book.html)" created="Sun, 06 Dec 2026 03:14:34 GMT">
+          <outline text="&gt; Mal Evans collected boxes of journals, photos and more during his time with the Fab Four, before tragedy struck. A new book brings many of them to light." created="Sun, 06 Dec 2026 03:14:51 GMT"/>
+        </outline>
+        <outline text="[With the Beatles: Mal Evans’ Illustrated Journey](https://kennethwomack.com/books/beatlesbooks/with-the-beatles-mal-evans-illustrated-journey/)" created="Sun, 06 Dec 2026 03:14:58 GMT">
+          <outline text="Want:" created="Sun, 06 Dec 2026 03:15:11 GMT"/>
+          <outline text="![Kenneth Womack: &quot;With The Beatles&quot; book](/images/2026/12/withthebeatles-9780063248557-c-jpg-05221633.webp)"/>
+        </outline>
+      </outline>
       <outline text="4th December" type="calendarDay" date="2026-12-04">
         <outline text="Maybe I need a cold storage folder of Markdown files for stuff in Things 3 that I’m not doing right now/soon, but don’t want cluttering up the app. There are projects and tasks that have been in there for literally years that I may not do soon or ever. Wouldn’t it be better to have them in files and folders if they’re not getting done anytime in the next six months? Hasn’t this become a refrigerator full of rotten food by now? We know how this ends, though. I offload a bunch of information and then never look at it again. Which may be the point." created="Sat, 05 Dec 2026 04:07:00 GMT"/>
         <outline text="I’m sick. I could feel it coming on since this morning. Not going to the cookie exchange or the 16mm movie this weekend. Fine." created="Sat, 05 Dec 2026 04:07:04 GMT"/>
