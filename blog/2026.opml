@@ -5,6 +5,27 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="9th December" type="calendarDay" date="2026-12-09">
+        <outline text="Worked at home one more day today to avoid spreading germs and freaking people out. Felt better than yesterday but still congested. Took no meds for the first time since Friday." created="Thu, 10 Dec 2026 03:16:22 GMT"/>
+        <outline text="Most of the times I had intrusive thoughts about googling things or looking them up on YouTube today, I added them to a short list in Bear, like this:" created="Thu, 10 Dec 2026 03:16:51 GMT" isUntitled="true">
+          <outline text="Google:" created="Thu, 10 Dec 2026 03:18:39 GMT">
+            <outline text="- [x] MD ATRAC bitrate and modern equivalent"/>
+            <outline text="- [ ] Service manual for Sony MDS-JB940"/>
+          </outline>
+          <outline text="YouTube:">
+            <outline text="- [ ] Why should I learn all the piano scales"/>
+          </outline>
+        </outline>
+        <outline text="How can I get Lightroom or one of the myriad RAW-developing apps to at least log the preset/profile used on an export? Is that already available or could Claude Cowork help with it, or could Claude Code write a script that could grab the info and put it in the burned JPG? I already take pains to log my process when I develop film photos in the darkroom. This seems hardly different when I want to know later how I got an image to look a certain way." created="Thu, 10 Dec 2026 03:19:19 GMT"/>
+        <outline text="Ok. Now I’m tired of seeing artificial film halation everywhere. That was quick." created="Thu, 10 Dec 2026 03:20:28 GMT"/>
+        <outline text="Listened to more MiniDiscs today (Sonic Youth and The Fall), both of them dubs of LPs. Surface noise sounds as weird in the ATRAC codec as it ever did. Clicks and pops sound less like dust and more like embers popping in a fireplace, which is distracting. Makes you wonder what’s happening to the rest of the transients. And fuzzed-out electric guitars on albums really don’t pair that great with MiniDisc. They turn into a hash. But after a while you forget about that and just listen to the music again. Kick drums are nice and muscular, if not transparent." created="Thu, 10 Dec 2026 03:20:39 GMT"/>
+        <outline text="[The Evolution of Synth Soundtracks | Current | The Criterion Collection](https://www.criterion.com/current/posts/8515-the-evolution-of-synth-soundtracks)" created="Thu, 10 Dec 2026 03:21:03 GMT">
+          <outline text="By Danz CM" created="Thu, 10 Dec 2026 03:22:52 GMT"/>
+        </outline>
+        <outline text="[asivery/webminidisc: Upload your Music to NetMD and HiMD MiniDisc devices thanks to WebUSB and WASM · GitHub](https://github.com/asivery/webminidisc)" created="Thu, 10 Dec 2026 03:22:58 GMT">
+          <outline text="Now I “need” a NetMD MiniDisc recorder. Maybe not. Maybe I’ll wait for Sprout to come out and install it in an iPod mini." created="Thu, 10 Dec 2026 03:23:44 GMT"/>
+        </outline>
+      </outline>
       <outline text="8th December" type="calendarDay" date="2026-12-08">
         <outline text="![Front panel of Sony MDS-JB940 MiniDisc deck](/images/2026/12/img-8878-08234929.webp)" created="Wed, 09 Dec 2026 04:42:02 GMT"/>
         <outline text="Turned on the Sony MDS-JB940 tonight to play some random MiniDiscs. Found a Shockwave Rider practice space recording from 2003, a bootleg I made of the Steep Canyon Rangers (venue unknown, probably 2002), and a disc with a single demo song from my friend Matt. It played everything fine, but there is some barely audible mechanical clicking going on. It hasn’t been lubed since I bought it and it could probably stand to be. I can't get into that right now." created="Wed, 09 Dec 2026 04:49:39 GMT"/>
