@@ -8,12 +8,12 @@
       <outline text="9th December" type="calendarDay" date="2026-12-09">
         <outline text="Worked at home one more day today to avoid spreading germs and freaking people out. Felt better than yesterday but still congested. Took no meds for the first time since Friday." created="Thu, 10 Dec 2026 03:16:22 GMT"/>
         <outline text="Most of the times I had intrusive thoughts about googling things or looking them up on YouTube today, I added them to a short list in Bear, like this:" created="Thu, 10 Dec 2026 03:16:51 GMT" isUntitled="true">
-          <outline text="Google:" created="Thu, 10 Dec 2026 03:18:39 GMT">
-            <outline text="- [x] MD ATRAC bitrate and modern equivalent"/>
-            <outline text="- [ ] Service manual for Sony MDS-JB940"/>
+          <outline text="Google:" created="Thu, 10 Dec 2026 03:18:39 GMT" list="bullets">
+            <outline text="[x] MD ATRAC bitrate and modern equivalent"/>
+            <outline text="[ ] Service manual for Sony MDS-JB940"/>
           </outline>
-          <outline text="YouTube:">
-            <outline text="- [ ] Why should I learn all the piano scales"/>
+          <outline text="YouTube:" list="bullets">
+            <outline text="[ ] Why should I learn all the piano scales"/>
           </outline>
         </outline>
         <outline text="How can I get Lightroom or one of the myriad RAW-developing apps to at least log the preset/profile used on an export? Is that already available or could Claude Cowork help with it, or could Claude Code write a script that could grab the info and put it in the burned JPG? I already take pains to log my process when I develop film photos in the darkroom. This seems hardly different when I want to know later how I got an image to look a certain way." created="Thu, 10 Dec 2026 03:19:19 GMT"/>
