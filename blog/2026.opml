@@ -5,6 +5,10 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
+      <outline text="12th December" type="calendarDay" date="2026-12-12">
+        <outline text="more MD stuff" created="Sun, 13 Dec 2026 04:02:22 GMT"/>
+        <outline text="" created="Sun, 13 Dec 2026 04:02:34 GMT"/>
+      </outline>
       <outline text="11th December" type="calendarDay" date="2026-12-11">
         <outline text="![Stack of MiniDiscs, Sony MZ-R70 player, and headphones](/images/2026/12/img-8883-12225638.webp)" created="Fri, 11 Dec 2026 20:55:51 GMT"/>
         <outline text="Total MiniDisc hotbrain today. Listened to Radiohead’s *Hail To The Thief* and a bunch of other stuff. I must have dubbed it with the Sony MDS-JB940 because it sounds fantastic. And what a pleasure to miss a bunch of phone notifications because I didn’t have to pick up the phone to look at which track was playing. My favorite thing was a mix disc of tracks I’d recorded from the “anewnoise” streaming station on Soma FM back in the early 2000s. A time capsule." created="Fri, 11 Dec 2026 20:56:40 GMT"/>
