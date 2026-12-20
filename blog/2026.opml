@@ -5,14 +5,13 @@
   </head>
   <body>
     <outline text="December 2026" type="calendarMonth" date="2026-12">
-      <outline text="19th December" type="calendarDay" date="2026-12-19">
-        <outline text="CHANGE TO DEC 17" created="Sun, 20 Dec 2026 00:41:32 GMT"/>
-        <outline text="[MiniLabel - Automatic and Custom Minidisc Label Maker](https://mini-label.pages.dev/)" created="Sun, 20 Dec 2026 00:41:38 GMT">
-          <outline text="&gt; **MiniDisc Labels, Made Automatically.** Search any album or upload your own cover art, and MiniLabel builds print-ready MiniDisc face labels, spines, sleeve labels and J-Cards for you, with colours and lettering matched to the artwork" created="Sun, 20 Dec 2026 00:42:14 GMT"/>
-          <outline text="Saw it announced on [reddit.com/r/minidisc](https://www.reddit.com/r/minidisc/comments/1yn7gmn/minilabel_an_automatic_custom_minidisc_label/)" created="Sun, 20 Dec 2026 00:42:15 GMT"/>
+      <outline text="17th December" type="calendarDay" date="2026-12-17">
+        <outline text="[MiniLabel - Automatic and Custom Minidisc Label Maker](https://mini-label.pages.dev/)" created="Fri, 18 Dec 2026 00:41:38 GMT">
+          <outline text="&gt; **MiniDisc Labels, Made Automatically.** Search any album or upload your own cover art, and MiniLabel builds print-ready MiniDisc face labels, spines, sleeve labels and J-Cards for you, with colours and lettering matched to the artwork" created="Fri, 18 Dec 2026 00:42:14 GMT"/>
+          <outline text="Saw it announced on [reddit.com/r/minidisc](https://www.reddit.com/r/minidisc/comments/1yn7gmn/minilabel_an_automatic_custom_minidisc_label/)" created="Fri, 18 Dec 2026 00:42:15 GMT"/>
         </outline>
-        <outline text="[John Dickerson on Wild Card with Rachel Martin](https://www.npr.org/2026/09/17/nx-s1-5971459/john-dickerson-slate-political-gabfest-navel-gazing)" created="Sun, 20 Dec 2026 00:43:04 GMT">
-          <outline text="Of course he was great. Hearing him talk, he will go to incredible pains to avoid speaking in clichés. He also has a podcast: [Navel Gazing](https://podcasts.apple.com/us/podcast/navel-gazing/id1738673107)" created="Sun, 20 Dec 2026 00:55:26 GMT">
+        <outline text="[John Dickerson on Wild Card with Rachel Martin](https://www.npr.org/2026/09/17/nx-s1-5971459/john-dickerson-slate-political-gabfest-navel-gazing)" created="Fri, 18 Dec 2026 00:43:04 GMT">
+          <outline text="Of course he was great. Hearing him talk, he will go to incredible pains to avoid speaking in clichés. He also has a podcast: [Navel Gazing](https://podcasts.apple.com/us/podcast/navel-gazing/id1738673107)" created="Fri, 18 Dec 2026 00:55:26 GMT">
             <outline text="&gt; Political Gabfest host John Dickerson has been a journalist for more than three decades, reporting about presidential campaigns, political scandals, the evolving state of our democracy. Along the way, he’s also been recording his observations in notebooks he has carried in his back pocket. On the Navel Gazing podcast, John Dickerson invites you to join him in figuring out what these thirty years of notebooks mean: sorting out what makes a life—or a day in a life—noteworthy."/>
           </outline>
         </outline>
